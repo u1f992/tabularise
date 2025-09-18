@@ -1,0 +1,29 @@
+{
+  "name": "@u1f992/tabularise",
+  "version": "0.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "lint": "eslint --fix \"src/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "build": "tsc",
+    "example": "node example/main.js > example/out.html"
+  },
+  "keywords": [],
+  "author": "Koutaro Mukai",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@types/hast": "^2.0.0",
+    "@types/node": "^24.5.2",
+    "eslint": "^9.35.0",
+    "hast-util-to-html": "^8.0.4",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.0"
+  },
+  "dependencies": {
+    "jimp": "^1.6.0"
+  }
+}
