@@ -59,9 +59,7 @@ function horizontalMerge(rects: Rect[]): Rect[] {
  * Groups a bitmap into axis-aligned rectangles by merging vertically identical horizontal runs.
  * Coordinates are half-open intervals: [x0, x1), [y0, y1).
  */
-export function mergeRectanglesByColor(
-  image: Pick<JimpInstance, "bitmap" | "getPixelColor">,
-): Rect[] {
+export function mergeRectanglesByColor(image: JimpInstance): Rect[] {
   const { height: H, width: W } = image.bitmap;
 
   type Run = { k: number; x0: number; x1: number };
